@@ -63,16 +63,19 @@
 
 ## 🚀 Featured Projects
 
-### 1. Mana Community Platform
-**React.js · Spring Boot · PostgreSQL**
 
-A community management platform with features for event management, sports registrations, worker management, and resident services.
+### 1. Globetrottr – Personalised Group Travel Platform
+**React.js · FastAPI · Python · OSRM**
 
-- Developing role-based workflows for residents, administrators, and staff.
-- Building REST APIs and backend services with Spring Boot and PostgreSQL.
-- Working on an AI-powered chatbot for conversational access to community services.
+A personalised and comfort-aware group travel planning platform that creates collaborative itineraries based on travellers' interests, preferences, and travel comfort.
 
-[View Repository](https://github.com/Mokshitha08-ui/REPLACE_WITH_MANA_REPOSITORY)
+- Contributed to frontend development and feature integration.
+- Developed interfaces for personalised group itineraries and travel preferences.
+- Worked on Motion Sickness Mode and comfort-aware route planning.
+- Supported controlled itinerary variations to accommodate different group preferences.
+
+[View Repository](https://github.com/Mokshitha08-ui/Globetrottr)
+
 
 ### 2. MindBridge
 **Next.js · React.js · TypeScript · Prisma · PostgreSQL**
@@ -83,7 +86,7 @@ A mental wellness platform for mood tracking, personal journaling, and community
 - Built interactive dashboards, mood tracking, and journaling features.
 - Developed community Circles with recommendations, join requests, and post interactions.
 
-[View Repository](https://github.com/Mokshitha08-ui/REPLACE_WITH_MINDBRIDGE_REPOSITORY)
+[View Repository](https://github.com/Mokshitha08-ui/MindBridge)
 
 ### 3. TrackHire
 **Vue.js · Node.js · Express.js · MongoDB**
@@ -94,7 +97,7 @@ A full-stack internship and job tracking platform.
 - Developed analytics dashboards for application progress and interview tracking.
 - Integrated AI-assisted resume-job matching and interview question generation.
 
-[View Repository](https://github.com/Mokshitha08-ui/REPLACE_WITH_TRACKHIRE_REPOSITORY)
+[View Repository](https://github.com/Mokshitha08-ui/TrackHire)
 
 ## 🏆 Hackathons & Activities
 
